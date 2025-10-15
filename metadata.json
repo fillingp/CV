@@ -1,0 +1,5 @@
+{
+  "name": "Interactive CV",
+  "description": "A visually striking, interactive CV application built with React and Tailwind CSS, featuring glowing effects and modal windows for detailed information.",
+  "requestFramePermissions": []
+}
